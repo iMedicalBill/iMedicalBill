@@ -15,29 +15,32 @@ Learning • Building • Exploring
 
 I'm an Informatics Engineering student exploring software development, databases, game development and UI/UX design.
 
-## Technologies I'm exploring
+## Technical toolkit
+
+<sub>LANGUAGES · FRAMEWORKS · CREATIVE TECHNOLOGY</sub>
+
+<table width="100%">
+<tr><td colspan="5" align="left"><b>01 / PROGRAMMING</b></td></tr>
+<tr><td align="center" width="20%"><img src="https://skillicons.dev/icons?i=python" width="46" alt="Python"/><br/><sub><b>Python</b></sub></td><td align="center" width="20%"><img src="https://skillicons.dev/icons?i=js" width="46" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub></td><td align="center" width="20%"><img src="https://skillicons.dev/icons?i=go" width="46" alt="Go"/><br/><sub><b>Go</b></sub></td><td align="center" width="20%"><img src="https://skillicons.dev/icons?i=cpp" width="46" alt="C++"/><br/><sub><b>C++</b></sub></td><td align="center" width="20%"><img src="https://skillicons.dev/icons?i=cs" width="46" alt="C#"/><br/><sub><b>C#</b></sub></td></tr>
+</table>
+
+<table width="100%">
+<tr><td colspan="5" align="left"><b>02 / WEB &amp; DATABASE</b></td></tr>
+<tr><td align="center" width="20%"><img src="https://skillicons.dev/icons?i=html" width="46" alt="HTML"/><br/><sub><b>HTML</b></sub></td><td align="center" width="20%"><img src="https://skillicons.dev/icons?i=css" width="46" alt="CSS"/><br/><sub><b>CSS</b></sub></td><td align="center" width="20%"><img src="https://skillicons.dev/icons?i=react" width="46" alt="React"/><br/><sub><b>React</b></sub></td><td align="center" width="20%"><img src="https://skillicons.dev/icons?i=nodejs" width="46" alt="Node.js"/><br/><sub><b>Node.js</b></sub></td><td align="center" width="20%"><img src="https://skillicons.dev/icons?i=postgres" width="46" alt="PostgreSQL"/><br/><sub><b>PostgreSQL</b></sub></td></tr>
+</table>
+
+<table width="100%">
+<tr><td colspan="7" align="left"><b>03 / CREATIVE &amp; TOOLS</b></td></tr>
+<tr><td align="center" width="14%"><img src="https://skillicons.dev/icons?i=unity" width="46" alt="Unity"/><br/><sub><b>Unity</b></sub></td><td align="center" width="14%"><img src="https://skillicons.dev/icons?i=blender" width="46" alt="Blender"/><br/><sub><b>Blender</b></sub></td><td align="center" width="14%"><img src="https://skillicons.dev/icons?i=figma" width="46" alt="Figma"/><br/><sub><b>Figma</b></sub></td><td align="center" width="14%"><img src="https://skillicons.dev/icons?i=git" width="46" alt="Git"/><br/><sub><b>Git</b></sub></td><td align="center" width="14%"><img src="https://skillicons.dev/icons?i=github" width="46" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td><td align="center" width="14%"><img src="https://skillicons.dev/icons?i=vscode" width="46" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td><td align="center" width="14%"><img src="https://skillicons.dev/icons?i=linux" width="46" alt="Linux"/><br/><sub><b>Linux</b></sub></td></tr>
+</table>
+
+<sub>Technologies explored through coursework and personal projects.</sub>
+
+## Education & interests
 
 <div align="center">
-
-**Programming**
-
-<img src="https://skillicons.dev/icons?i=python,js,go,cpp,cs" alt="Python, JavaScript, Go, C++, C#"/>
-
-**Web & Database**
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,postgres" alt="HTML, CSS, React, Node.js, PostgreSQL"/>
-
-**Creative & Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=unity,blender,figma,git,github,vscode,linux" alt="Unity, Blender, Figma, Git, GitHub, VS Code, Linux"/>
-
+<img src="assets/education.svg" width="100%" alt="Education: Informatics Engineering student. Interests: software development, databases, UI/UX, game development and networking."/>
 </div>
-
-## Education & experience
-
-| Education | Experience & certifications |
-| :--- | :--- |
-| Informatics Engineering student | Details to be added |
 
 ## GitHub analytics
 
