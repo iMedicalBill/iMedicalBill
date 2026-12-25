@@ -81,13 +81,11 @@ I'm an Informatics Engineering student exploring software development, databases
 
 Game previews above; playable versions open in the interactive portfolio.
 
-## Contact
-
-[GitHub](https://github.com/iMedicalBill) · [Instagram](https://instagram.com/billiandreas_)
-
 <div align="center">
 
-[Visit my full developer dashboard](https://imedicalbill.github.io/)
+*Thanks for stopping by!*
+
+<sub>Always learning, always building.</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8495AD,100:414B5E&height=90&section=footer" width="100%" alt=""/>
 
