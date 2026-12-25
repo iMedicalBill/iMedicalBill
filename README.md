@@ -53,12 +53,15 @@ I'm an Informatics Engineering student exploring software development, databases
 
 ## Featured projects
 
-| Project | Technology |
-| :--- | :--- |
-| Unity 3D obstacle runner prototype | Unity · C# |
-| Letterboxd UI/UX prototype | Figma |
-| Go REST API coursework | Go · REST |
-| Computer networking simulations | Packet Tracer |
+[<img src="assets/letterboxd.svg" width="100%" alt="Letterboxd mobile app redesign — view Figma design"/>](https://www.figma.com/design/k9vLHQUsIQVJRM59GsLvni/Letterboxd---Project-Ujian-IMK?node-id=0-1)
+
+[View original Figma design](https://www.figma.com/design/k9vLHQUsIQVJRM59GsLvni/Letterboxd---Project-Ujian-IMK?node-id=0-1)
+
+| Other projects | Technology | Status |
+| :--- | :--- | :--- |
+| Unity 3D obstacle runner | Unity · C# | In development |
+| Go programming coursework | Go | Examples to be added |
+| Network simulations | Packet Tracer | Examples to be added |
 
 [Browse my public repositories](https://github.com/iMedicalBill?tab=repositories)
 
