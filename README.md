@@ -33,23 +33,46 @@ I'm an Informatics Engineering student exploring software development, databases
 
 </div>
 
+## Education & experience
+
+| Education | Experience & certifications |
+| :--- | :--- |
+| Informatics Engineering student | Details to be added |
+
+## GitHub analytics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=iMedicalBill&amp;show_icons=true&amp;bg_color=414B5E&amp;title_color=D6E4FA&amp;text_color=F2F5FA&amp;icon_color=B9CBE5&amp;hide_border=true" alt="GitHub statistics" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iMedicalBill&amp;layout=compact&amp;bg_color=414B5E&amp;title_color=D6E4FA&amp;text_color=F2F5FA&amp;hide_border=true" alt="Repository language statistics" width="40%"/>
+
+</div>
+
 ## Featured projects
 
-- Unity 3D obstacle runner prototype
-- Letterboxd UI/UX prototype
-- Go REST API coursework
-- Computer networking simulations
+| Project | Technology |
+| :--- | :--- |
+| Unity 3D obstacle runner prototype | Unity · C# |
+| Letterboxd UI/UX prototype | Figma |
+| Go REST API coursework | Go · REST |
+| Computer networking simulations | Packet Tracer |
 
 [Browse my public repositories](https://github.com/iMedicalBill?tab=repositories)
 
 ## 🎮 Arcade Zone
 
-Take a break and play a game in my interactive portfolio.
+<div align="center">
 
-| Snake | Tic-Tac-Toe |
-| :---: | :---: |
-| Classic arcade game | Play against the computer |
-| [Play Snake](https://imedicalbill.github.io/#arcade) | [Play Tic-Tac-Toe](https://imedicalbill.github.io/#arcade) |
+[<img src="assets/snake.svg" width="47%" alt="Snake game preview — click to play"/>](https://imedicalbill.github.io/#arcade)
+[<img src="assets/tictactoe.svg" width="47%" alt="Tic-Tac-Toe game preview — click to play"/>](https://imedicalbill.github.io/#arcade)
+
+</div>
+
+Game previews above; playable versions open in the interactive portfolio.
+
+## Contact
+
+[GitHub](https://github.com/iMedicalBill) · [Instagram](https://instagram.com/billiandreas_)
 
 <div align="center">
 
