@@ -57,11 +57,12 @@ I'm an Informatics Engineering student exploring software development, databases
 
 [View original Figma design](https://www.figma.com/design/k9vLHQUsIQVJRM59GsLvni/Letterboxd---Project-Ujian-IMK?node-id=0-1)
 
+<img src="assets/networking.svg" width="100%" alt="Network Infrastructure and Simulation — illustrative topology, Cisco Packet Tracer academic projects"/>
+
 | Other projects | Technology | Status |
 | :--- | :--- | :--- |
 | Unity 3D obstacle runner | Unity · C# | In development |
 | Go programming coursework | Go | Examples to be added |
-| Network simulations | Packet Tracer | Examples to be added |
 
 [Browse my public repositories](https://github.com/iMedicalBill?tab=repositories)
 
