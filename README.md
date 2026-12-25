@@ -6,6 +6,10 @@
 
 Learning • Building • Exploring
 
+[![Instagram](https://img.shields.io/badge/Instagram-53647D?style=for-the-badge&logo=instagram&logoColor=D6E4FA)](https://www.instagram.com/billiandreas_/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-53647D?style=for-the-badge&logo=linkedin&logoColor=D6E4FA)](https://www.linkedin.com/in/billy-andreas-pasaribu-489a74252/)
+![Discord: billylabublue](https://img.shields.io/badge/Discord-billylabublue-53647D?style=for-the-badge&logo=discord&logoColor=D6E4FA)
+
 [![Interactive Portfolio](https://img.shields.io/badge/Explore%20my%20dashboard-53647D?style=for-the-badge&logo=github&logoColor=white)](https://imedicalbill.github.io/)
 [![Play Games](https://img.shields.io/badge/Arcade%20Zone-697A94?style=for-the-badge&logo=gamejolt&logoColor=white)](https://imedicalbill.github.io/#arcade)
 
